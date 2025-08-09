@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@tiptap/extension-horizontal-rule": "^2.24.1"
+  }
+}
